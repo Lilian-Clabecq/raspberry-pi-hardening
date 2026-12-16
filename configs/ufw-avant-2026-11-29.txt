@@ -1,0 +1,25 @@
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 51820/udp                  ALLOW IN    Anywhere                  
+[ 2] 3001/tcp on wg0            ALLOW IN    Anywhere                  
+[ 3] 3000/tcp on wg0            ALLOW IN    Anywhere                  
+[ 4] 22/tcp on wg0              ALLOW IN    Anywhere                  
+[ 5] 22/tcp                     ALLOW IN    192.168.1.0/24            
+[ 6] 25565/tcp                  DENY IN     Anywhere                  
+[ 7] Anywhere on eth0           ALLOW FWD   Anywhere on wg0           
+[ 8] 3002/tcp on wg0            ALLOW IN    Anywhere                  
+[ 9] 3003/tcp on wg0            ALLOW IN    Anywhere                   # Carnet Hornet
+[10] 3005/tcp on wg0            ALLOW IN    Anywhere                   # Mountips
+[11] Anywhere                   ALLOW IN    192.168.1.16              
+[12] 51820/udp (v6)             ALLOW IN    Anywhere (v6)             
+[13] 3001/tcp (v6) on wg0       ALLOW IN    Anywhere (v6)             
+[14] 3000/tcp (v6) on wg0       ALLOW IN    Anywhere (v6)             
+[15] 22/tcp (v6) on wg0         ALLOW IN    Anywhere (v6)             
+[16] 25565/tcp (v6)             DENY IN     Anywhere (v6)             
+[17] Anywhere (v6) on eth0      ALLOW FWD   Anywhere (v6) on wg0      
+[18] 3002/tcp (v6) on wg0       ALLOW IN    Anywhere (v6)             
+[19] 3003/tcp (v6) on wg0       ALLOW IN    Anywhere (v6)              # Carnet Hornet
+[20] 3005/tcp (v6) on wg0       ALLOW IN    Anywhere (v6)              # Mountips
+

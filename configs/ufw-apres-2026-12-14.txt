@@ -1,0 +1,23 @@
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 51820/udp                  ALLOW IN    Anywhere                   # Port WireGuard
+[ 2] 22/tcp on wg0              ALLOW IN    Anywhere                   # SSH - VPN
+[ 3] Anywhere on eth0           ALLOW FWD   Anywhere on wg0            # Routage WireGuard vers l'extérieur
+[ 4] Anywhere                   ALLOW IN    192.168.1.16               # PC - réseau local
+[ 5] 3000:3005/tcp              ALLOW IN    192.168.1.22               # iPhone - sites local
+[ 6] 3000:3005/tcp on wg0       ALLOW IN    Anywhere                   # Sites - VPN
+[ 7] 51821/udp                  ALLOW IN    Anywhere                   # WireGuard [nom masqué]
+[ 8] 3004/tcp on wg-[masqué]    ALLOW IN    Anywhere                   # [site d'un proche, nom masqué]
+[ 9] 51822/udp                  ALLOW IN    Anywhere                   # WireGuard Minecraft
+[10] 25565/tcp on wg-minecraft  ALLOW IN    Anywhere                   # Minecraft - potes
+[11] 51820/udp (v6)             ALLOW IN    Anywhere (v6)              # Port WireGuard - IPv6
+[12] 22/tcp (v6) on wg0         ALLOW IN    Anywhere (v6)              # SSH - VPN - IPv6
+[13] Anywhere (v6) on eth0      ALLOW FWD   Anywhere (v6) on wg0       # Routage WireGuard vers l'extérieur - IPv6
+[14] 3000:3005/tcp (v6) on wg0  ALLOW IN    Anywhere (v6)              # Sites - VPN - IPv6
+[15] 51821/udp (v6)             ALLOW IN    Anywhere (v6)              # WireGuard [nom masqué]
+[16] 3004/tcp (v6) on wg-[masqué] ALLOW IN    Anywhere (v6)              # [site d'un proche, nom masqué]
+[17] 51822/udp (v6)             ALLOW IN    Anywhere (v6)              # WireGuard Minecraft
+[18] 25565/tcp (v6) on wg-minecraft ALLOW IN    Anywhere (v6)              # Minecraft - potes
+

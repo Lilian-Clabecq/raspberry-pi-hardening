@@ -1,0 +1,20 @@
+lilian@Lilian:~ $ sudo grep -E "Packages that will be upgraded|All upgrades installed|No packages found" /var/log/unattended-upgrades/unattended-upgrades.log
+2026-12-10 17:17:57,998 INFO Packages that will be upgraded: containerd libldb2 libsmbclient0 libtalloc2 libtdb1 libtevent0t64 libwbclient0 samba-libs
+2026-12-10 17:18:07,276 INFO All upgrades installed
+2026-12-10 17:18:08,659 DEBUG upgrade result: True All upgrades installed
+2026-12-10 17:18:28,770 INFO Packages that will be upgraded: containerd libldb2 libsmbclient0 libtalloc2 libtdb1 libtevent0t64 libwbclient0 samba-libs
+2026-12-10 17:18:37,623 INFO All upgrades installed
+2026-12-10 17:18:39,098 DEBUG upgrade result: True All upgrades installed
+2026-12-11 04:00:21,588 INFO Packages that will be upgraded: containerd libldb2 libsmbclient0 libtalloc2 libtdb1 libtevent0t64 libwbclient0 samba-libs
+2026-12-11 04:00:55,406 INFO All upgrades installed
+2026-12-12 04:00:15,690 INFO Packages that will be upgraded: chromium chromium-common chromium-l10n libheif-plugin-dav1d libheif-plugin-libde265 libheif1
+2026-12-12 04:00:54,308 INFO All upgrades installed
+2026-12-13 04:00:08,108 INFO No packages found that can be upgraded unattended and no pending auto-removals
+2026-12-14 04:00:13,808 INFO Packages that will be upgraded: gstreamer1.0-plugins-good
+2026-12-14 04:00:20,576 INFO All upgrades installed
+
+lilian@Lilian:~ $ apt list --upgradable
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Listing...

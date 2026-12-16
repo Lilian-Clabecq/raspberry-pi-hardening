@@ -1,0 +1,13 @@
+[DEFAULT]
+# 5 échecs en 10 minutes = bannie 1 heure, plus longtemps si elle recommence
+maxretry = 5
+findtime = 10m
+bantime  = 1h
+bantime.increment = true
+bantime.maxtime   = 1w
+# Jamais bannis : la Pi elle-même et le réseau VPN (seulement mes appareils)
+ignoreip = 127.0.0.1/8 ::1 10.200.70.0/24
+
+[sshd]
+enabled = true
+backend = systemd
